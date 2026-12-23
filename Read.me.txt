@@ -1,0 +1,31 @@
+# Indian Banking Transaction Analysis Dashboard
+
+## Project Overview
+This project focuses on analysing Indian banking transaction data using Microsoft Excel. An interactive dashboard was created to understand transaction trends, regional performance, and fraud patterns.
+
+## Tools Used
+- Microsoft Excel
+- Pivot Tables
+- Pivot Charts
+- Slicers
+- Data Visualization
+
+## Dashboard Features
+- Regional Transaction Volume
+- Fraud Transaction Analysis
+- Transaction Type Distribution
+- Monthly Transaction Trends
+- Interactive Slicers for Region, Fraud Status, Transaction Type, and Account Type
+
+## Key Highlights
+- Created an interactive Excel dashboard.
+- Used Pivot Tables and Pivot Charts for data analysis.
+- Added slicers to filter and explore transaction data.
+- Presented transaction insights through visualizations.
+
+## Project Files
+- `Indian_Banking_Dashboard.xlsx` – Excel dashboard
+- `Dashboard_Screenshot.png` – Dashboard preview
+
+## Conclusion
+This project helped me improve my Excel skills and understand how to analyse banking transactions and present insights through an interactive dashboard.
